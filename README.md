@@ -1,11 +1,9 @@
+<img src="assets/profile-banner.png" alt="Ali Mukhtarlı, Computer Engineering student at Khazar University" width="100%">
+
 <div align="center">
 
-# Ali Mukhtarlı
-
-**Frontend Developer · Computer Engineering Student**
-
 I design and build web interfaces, and I study the engineering behind them.
-Based in Baku. Undergraduate at Khazar University.
+Based in Baku.
 
 [Email](mailto:alimukhtarli085@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ali-mukhtarli-6aa7b33ab/) · [GitHub](https://github.com/AliMukhtarli)
 
@@ -69,22 +67,22 @@ Languages and tools below are ones I have used in these repositories, or named s
 Approximate share of source code in the public repositories. [DjangoLearning](https://github.com/AliMukhtarli/DjangoLearning) is left out of this count because it contains a committed virtual environment, which would otherwise dwarf the real projects.
 
 <p>
-  <img src="https://img.shields.io/badge/Java-66%25-b07219?style=flat-square" alt="Java, about 66 percent" />
-  <img src="https://img.shields.io/badge/JavaScript-14%25-f1e05a?style=flat-square&labelColor=24292f" alt="JavaScript, about 14 percent" />
-  <img src="https://img.shields.io/badge/SQL-9%25-336791?style=flat-square" alt="SQL, about 9 percent" />
-  <img src="https://img.shields.io/badge/CSS-5%25-563d7c?style=flat-square" alt="CSS, about 5 percent" />
-  <img src="https://img.shields.io/badge/HTML-4%25-e34c26?style=flat-square" alt="HTML, about 4 percent" />
-  <img src="https://img.shields.io/badge/Python-2%25-3572A5?style=flat-square" alt="Python, about 2 percent" />
+  <img src="https://img.shields.io/badge/Java-66%25-1D4ED8?style=flat-square&labelColor=0A1628" alt="Java, about 66 percent" />
+  <img src="https://img.shields.io/badge/JavaScript-14%25-0284C7?style=flat-square&labelColor=0A1628" alt="JavaScript, about 14 percent" />
+  <img src="https://img.shields.io/badge/SQL-9%25-0369A1?style=flat-square&labelColor=0A1628" alt="SQL, about 9 percent" />
+  <img src="https://img.shields.io/badge/CSS-5%25-0891B2?style=flat-square&labelColor=0A1628" alt="CSS, about 5 percent" />
+  <img src="https://img.shields.io/badge/HTML-4%25-06B6D4?style=flat-square&labelColor=0A1628" alt="HTML, about 4 percent" />
+  <img src="https://img.shields.io/badge/Python-2%25-22D3EE?style=flat-square&labelColor=0A1628" alt="Python, about 2 percent" />
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=AliMukhtarli&theme=github-dark&hide_border=true" alt="GitHub contribution streak for AliMukhtarli" />
+  <img src="https://streak-stats.demolab.com?user=AliMukhtarli&hide_border=true&background=0A1628&ring=3B82F6&fire=22D3EE&currStreakNum=67E8F9&sideNums=60A5FA&currStreakLabel=E0F2FE&sideLabels=93C5FD&dates=7DD3FC&stroke=0E2744" alt="GitHub contribution streak for AliMukhtarli" />
 </p>
 
 ## Contact
 
 <p>
-  <a href="mailto:alimukhtarli085@gmail.com"><img src="https://img.shields.io/badge/Email-alimukhtarli085%40gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white" alt="Email Ali Mukhtarlı" /></a>
-  <a href="https://www.linkedin.com/in/ali-mukhtarli-6aa7b33ab/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Mukhtarlı-24292f?style=flat-square&logo=linkedin&logoColor=white" alt="Ali Mukhtarlı on LinkedIn" /></a>
-  <a href="https://github.com/AliMukhtarli"><img src="https://img.shields.io/badge/GitHub-AliMukhtarli-24292f?style=flat-square&logo=github&logoColor=white" alt="AliMukhtarli on GitHub" /></a>
+  <a href="mailto:alimukhtarli085@gmail.com"><img src="https://img.shields.io/badge/Email-alimukhtarli085%40gmail.com-0A1628?style=flat-square&logo=gmail&logoColor=22D3EE" alt="Email Ali Mukhtarlı" /></a>
+  <a href="https://www.linkedin.com/in/ali-mukhtarli-6aa7b33ab/"><img src="https://img.shields.io/badge/LinkedIn-Ali%20Mukhtarlı-0A1628?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="Ali Mukhtarlı on LinkedIn" /></a>
+  <a href="https://github.com/AliMukhtarli"><img src="https://img.shields.io/badge/GitHub-AliMukhtarli-0A1628?style=flat-square&logo=github&logoColor=60A5FA" alt="AliMukhtarli on GitHub" /></a>
 </p>
